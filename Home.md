@@ -1,6 +1,6 @@
 # About PDFComp
 ## Introduction
-PDFComp extracts text from PDF files and compares them. The first thing to note is that it cannot compare images or the position/format of text. Even if the columns in a table are misaligned, it will not detect differences if the text is the same. It also cannot detect differences such as strikethroughs. Please observe the screen carefully before using it.
+PDFComp extracts text from PDF files and compares them. The first thing to note is that it cannot compare images or the position/format of text. Even if the columns in a table are misaligned, it will not detect differences if the text is the same. A new experimental feature has also been added that allows you to compare text annotations such as font color, strikethrough, and underlining. Please keep these points in mind as you review the differences.
 
 ## Operation
 Auto operation  
@@ -43,18 +43,18 @@ Since the text is compared while referring to the chapter structure of the curre
 * Use 'Compare Document' when bookmarks are not included. It compares the entire file at once according to the text sentences without considering the chapter structure.
 
 2. **In Bounds mode**, you can select one part of a page to compare. Examples of applications include:
-* Selecting part of a long paragraph or table to examine it more carefully.
-* Re-running a clean comparison on content that previously spanned two pages and was marked across page boundaries.
-* Comparing only the main text while ignoring headers and footers. When used together with the “Next different page” button, you can jump directly to pages that contain differences.
+* Comparing only the main text while ignoring headers and footers. 
+* Select specific parts of long paragraphs or tables to compare them more closely.
+* When you want to carefully re-compare parts that you couldn't compare properly before.
 
 3. About **'Next different page'** and **'Previous different page'**
-This is useful when first checking the differences in PDF files, and moves to the page where there is a difference. At this time, the behavior when moving is slightly different between Compare Page and Compare Bookmark/Document.
+These functions are useful when first checking the differences between PDF files, as they move to pages that contain differences while comparing the documents. The behavior when moving between pages differs slightly between Page Comparison and Bookmark/Document Comparison.
 
 * Compare Page  
 Since this mode compares one page at a time, both PDFs advance by one page and are compared. If no differences are found, it continues to the next page.
 
 * Compare Bookmark / Compare Book  
-These modes first compare the entire target range at once, then jump to pages that contain differences.
+These modes first compare the target range at once, then jump to pages that contain differences.
 One page in the left PDF does not always correspond to one page in the right PDF.
 For example, if the right PDF contains more text for the same section, it may span multiple pages. In such cases, only the right-side pages advance.
 
